@@ -1,0 +1,58 @@
+/* 共通ここから */
+.inner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+
+
+.header__title{
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.page__title{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+
+/* headerここから */
+
+.header__nav{
+  display: flex;
+  justify-content: space-between;
+}
+
+.header__nav-link{
+  display: flex;
+  gap: 30px;
+}
+
+
+/* fvここから */
+
+.fv{
+  background-image: url(../img/hero__img.png);
+  height: 100vh;
+}
+
+.fv__news {
+  background: rgba(255, 255, 255, 0.7); /* 0.7の数値で透明度を調整 */
+}
+
+
+/* archive-blog.phpはこちら */
+.blog-thumbnail img {
+  width: 100%;
+  max-width: 400px;  /* お好みのサイズに調整 */
+  height: 200px;
+  object-fit: cover;  /* トリミングして比率を保つ */
+}
+
+
+
+
+/* single-news.phpここから */
